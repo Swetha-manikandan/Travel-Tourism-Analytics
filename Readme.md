@@ -115,20 +115,20 @@ Travel-Tourism-Analytics
 ##  Dashboard Preview
 
 ### Customers & Destination Analysis
-
+![alt text](<Screenshots/Customers and Destinations.png>)
 
 ### Packages & Promotions Analysis
-![alt text](image-1.png)
+![alt text](<Screenshots/Packages and Promotions.png>)
 
 ### Hotels & Transport Analysis
-![alt text](image-2.png)
+![alt text](<Screenshots/Hotels and Transport.png>)
 
 ### Booking Analysis
-![alt text](image-3.png)
+![alt text](<Screenshots/Bookings agents and Bookings.png>)
 
 ---
 
-## 💼 Skills Demonstrated
+##  Skills Demonstrated
 
 - Data Cleaning & Transformation
 - Power Query
@@ -141,11 +141,11 @@ Travel-Tourism-Analytics
 
 ---
 
-## 👩‍💻 Author
+##  Author
 
 **Swetha Manikandan**
 
-- 💼 LinkedIn: *Add your LinkedIn profile*
-- 💻 GitHub: *Add your GitHub profile*
+-  LinkedIn: https://www.linkedin.com/in/swetha-manikandanm/
+-  GitHub: https://github.com/Swetha-manikandan
 
 ⭐ If you found this project useful, consider giving it a **Star**!
